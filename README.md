@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👋 Hola, soy Andrew Lara
 
-<!--
-**alara05/alara05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de desarrollo de software apasionado por la tecnología y la creación de soluciones innovadoras.
 
-Here are some ideas to get you started:
+## 🚀 Sobre mí
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 💻 Me gusta trabajar en desarrollo web y backend
+* ⚙️ Experiencia con Node.js, HTML, CSS y JavaScript
+* 🛠️ Interesado en bases de datos y sistemas distribuidos
+* 📚 Siempre aprendiendo nuevas tecnologías
+
+## 🧰 Tecnologías y herramientas
+
+* Lenguajes: JavaScript, SQL, Java
+* Backend: Node.js
+* Frontend: HTML, CSS
+* Bases de datos: MySQL, Oracle
+* Herramientas: Git, GitHub, Docker
+
+## 📌 Proyectos destacados
+
+* 📚 Sistema de gestión de biblioteca (Frontend + API en Node.js)
+* 🍽️ Gestor de restaurante con base de datos relacional
+* 📊 Implementaciones numéricas como Runge-Kutta con visualización
+
+## 📈 Actualmente
+
+* 🔧 Mejorando mis habilidades en desarrollo full stack
+* 📖 Aprendiendo más sobre arquitectura de software
+
+## 📫 Contacto
+
+* 📧 Email: [tuemail@example.com](mailto:tuemail@example.com)
+* 💼 LinkedIn: (opcional)
+
+---
+
+⭐ *Siempre abierto a colaborar en proyectos y aprender algo nuevo.*

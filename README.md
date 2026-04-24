@@ -1,38 +1,37 @@
-# 👋 Hola, soy Andrew Lara
+# 👋 Hi, I'm Andrew Lara
 
-🎓 Estudiante de desarrollo de software apasionado por la tecnología y la creación de soluciones innovadoras.
+🎓 Software development student passionate about technology and building innovative solutions.
 
-## 🚀 Sobre mí
+## 🚀 About Me
 
-* 💻 Me gusta trabajar en desarrollo web y backend
-* ⚙️ Experiencia con Node.js, HTML, CSS y JavaScript
-* 🛠️ Interesado en bases de datos y sistemas distribuidos
-* 📚 Siempre aprendiendo nuevas tecnologías
+* 💻 I enjoy working on web and backend development
+* ⚙️ Experience with Node.js, HTML, CSS, and JavaScript
+* 🛠️ Interested in databases and distributed systems
+* 📚 Always learning new technologies
 
-## 🧰 Tecnologías y herramientas
+## 🧰 Technologies & Tools
 
-* Lenguajes: JavaScript, SQL, Java
+* Languages: JavaScript, SQL, Java
 * Backend: Node.js
 * Frontend: HTML, CSS
-* Bases de datos: MySQL, Oracle
-* Herramientas: Git, GitHub, Docker
+* Databases: MySQL, Oracle
+* Tools: Git, GitHub, Docker
 
-## 📌 Proyectos destacados
+## 📌 Featured Projects
 
-* 📚 Sistema de gestión de biblioteca (Frontend + API en Node.js)
-* 🍽️ Gestor de restaurante con base de datos relacional
-* 📊 Implementaciones numéricas como Runge-Kutta con visualización
+* 📚 Library management system (Frontend + Node.js API)
+* 🍽️ Restaurant management system with relational database
+* 📊 Numerical methods implementations like Runge-Kutta with visualization
 
-## 📈 Actualmente
+## 📈 Currently
 
-* 🔧 Mejorando mis habilidades en desarrollo full stack
-* 📖 Aprendiendo más sobre arquitectura de software
+* 🔧 Improving my full stack development skills
+* 📖 Learning more about software architecture
 
-## 📫 Contacto
+## 📫 Contact
 
-* 📧 Email: [tuemail@example.com](mailto:tuemail@example.com)
-* 💼 LinkedIn: (opcional)
+* 📧 Email: [andrewlara7u7@gmail.com](mailto:andrewlara7u7@gmail.com)
 
 ---
 
-⭐ *Siempre abierto a colaborar en proyectos y aprender algo nuevo.*
+⭐ *Always open to collaborating on projects and learning something new.*
